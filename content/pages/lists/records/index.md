@@ -51,3 +51,7 @@ At the beginning of 2025, Kavya got me a record player as an incredibly sweet we
 | Cannons                  | Fever Dream                     | Apr 22, 2026 | The Salt Shed                             |
 | Michael Jackson          | Dangerous                       | Aug 18, 2026 | Amazon                                    |
 | Lorde                    | Melodrama                       | Sep 12, 2026 | (from Siddhesh)                           |
+| Odesza                   | Summers Gone                    | Dec 11, 2026 | Shuga Records                             |
+| Twenty One Pilots        | Breach                          | Dec 11, 2026 | Shuga Records                             |
+| Twenty One Pilots        | Clancy                          | Dec 11, 2026 | Shuga Records                             |
+| Thirty Seconds to Mars   | A Beautiful Lie                 | Dec 11, 2026 | Shuga Records                             |
