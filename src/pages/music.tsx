@@ -19,6 +19,14 @@ const Covers = () => (
     </p>
     <ul>
       <li>
+        <L to="https://www.youtube.com/watch?v=vZ_O5TpLf30">Wildflower (ft. Ishanie)</L>,{" "}
+        <b>Billie Eilish</b>. August 2025. 🎤🤝
+      </li>
+      <li>
+        <L to="https://www.youtube.com/watch?v=w7B0eMagpsQ">Die With A Smile</L>,{" "}
+        <b>Lady Gaga, Bruno Mars</b>. July 2025. 🥁
+      </li>
+      <li>
         <L to="https://www.youtube.com/watch?v=OT1XhD7vTQs">
           Happy Little Pill/Kanulanu Thaake (ft. Kavya)
         </L>
@@ -112,9 +120,16 @@ const SamsLessons = () => (
     <h2 id="drumcovers">Sam's Lessons Drum Covers</h2>
     <p>
       These are songs I've learned as part of my lessons at{" "}
-      <L to="https://www.samslessons.com/">Sam's Lessons</L>.
+      <L to="https://www.samslessons.com/">Sam's Lessons</L>. Thank you Sam and Jackson!
     </p>
     <ul>
+      <li>
+        <L to="https://www.youtube.com/watch?v=o-jy3ybRRp4">Instant Destiny</L>, <b>Tame Impala</b>.
+        December 2026.
+      </li>
+      <li>
+        <L to="https://www.youtube.com/watch?v=v_jAnHvrVRI">Hysteria</L>, <b>Muse</b>. March 2026.
+      </li>
       <li>
         <L to="https://www.youtube.com/watch?v=mSkepszV1cM">Mind Over Matter</L>,{" "}
         <b>Young the Giant</b>. June 2025.
@@ -259,7 +274,7 @@ const Awaaz = () => (
         <L to="https://www.youtube.com/watch?v=DncMpQoxO3E&list=PLEwKvRIp2FHK2a2DxudZOP8dPMl31oZZQ">
           Studio recording
         </L>
-        ) (<L to="https://youtu.be/fvaBi5SdTTA?si=LW1C-ID4yJXhRfbr&t=445">Desi Dhamaka 2017</L>
+        ) (<L to="https://www.youtube.com/watch?v=fvaBi5SdTTA?t=445">Desi Dhamaka 2017</L>
         ).
       </li>
       <li>
@@ -308,7 +323,7 @@ const Awaaz = () => (
         <L to="https://www.youtube.com/watch?v=o3QCeqIMWmA&list=PLEwKvRIp2FHKWgP0w4sFPTiAlp4rUJSMU">
           Studio recording
         </L>
-        ) (<L to="https://youtu.be/6jbcj07p5nM?si=E8TLTLxllnbZmktt&t=326">Anahat 2015</L>
+        ) (<L to="https://www.youtube.com/watch?v=6jbcj07p5nM?t=326">Anahat 2015</L>
         ). Soloist for Zara Sa.
       </li>
     </ul>
@@ -324,7 +339,8 @@ const Awaaz = () => (
     </p>
     <ul>
       <li>
-        Show Me the Meaning of Being Lonely (<L to="https://youtu.be/entlODZjEXU">Aarohi 2015</L>).
+        Show Me the Meaning of Being Lonely (
+        <L to="https://www.youtube.com/watch?v=entlODZjEXU">Aarohi 2015</L>).
       </li>
       <li>
         Aadat/Ain't No Sunshine (

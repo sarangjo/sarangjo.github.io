@@ -18,6 +18,7 @@ const Links = {
   canon: "https://www.canonlab.org/",
   swiper: "https://doi.org/10.1145/3695053.3731022",
   andrew: "https://people.cs.uchicago.edu/~aachien/lssg/people/andrew-chien/",
+  infleqtion: "https://infleqtion.com/glossary/",
 };
 
 const Me = () => <span style={{ backgroundColor: "skyblue" }}>Sarang Joshi</span>;
@@ -62,10 +63,15 @@ export default function ResearchPage(props: PageProps) {
         </li>
       </ul>
       <p>
+        I co-created <L to={Links.infleqtion}>Infleqtion's Quantum Glossary</L> as part of their
+        website update in 2026 with the goal of providing visitors to Infleqtion's website with an
+        accessible yet informative insight into important quantum computing terms.
+      </p>
+      {/* <p>
         I previously worked on a small project in sustainable computing research with{" "}
         <L to={Links.andrew}>Andrew Chien</L>, as part of the LSSG group, on modeling data center
         cooling systems.
-      </p>
+      </p> */}
       <h2>
         University of Washington (2014-18){" "}
         <L style={{ boxShadow: "none", lineHeight: "45px" }} to={Links.uw}>
