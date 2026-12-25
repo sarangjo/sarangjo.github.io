@@ -49,7 +49,7 @@ At the beginning of 2025, Kavya got me a record player as an incredibly sweet we
 | Bob Moses                | The Silence in Between          | Oct 18, 2025 | Bob Moses Shop                       |
 | Daft Punk                | Random Access Memories          | Dec 21, 2025 | Reckless Records, Chicago            |
 | Cannons                  | Fever Dream                     | Apr 22, 2026 | The Salt Shed                        |
-| The Beatles              | Abbey Road                      | ??? ??, 2026 | ???                                  |
+| The Beatles              | Abbey Road                      | Jul 10, 2026 | (from Sujatha Atha and Vijay Mama)   |
 | Michael Jackson          | Dangerous                       | Aug 18, 2026 | Amazon                               |
 | Lorde                    | Melodrama                       | Sep 12, 2026 | (from Siddhesh)                      |
 | Odesza                   | Summers Gone                    | Dec 11, 2026 | Shuga Records (from Snigdaa)         |
