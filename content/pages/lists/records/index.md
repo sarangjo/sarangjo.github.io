@@ -56,3 +56,4 @@ At the beginning of 2025, Kavya got me a record player as an incredibly sweet we
 | Twenty One Pilots        | Breach                          | Dec 11, 2026 | Shuga Records                        |
 | Twenty One Pilots        | Clancy                          | Dec 11, 2026 | Shuga Records                        |
 | Thirty Seconds to Mars   | A Beautiful Lie                 | Dec 11, 2026 | Shuga Records                        |
+| Keane                    | Hopes and Fears                 | Dec 28, 2026 | Amazon                               |
